@@ -1,0 +1,41 @@
+# Ignorar el vacío innecesario
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Base de datos local (se recrea al iniciar)
+macchiato.db
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de IDE y sistema
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Logs de la melancolía
+*.log
+logs/
+
+# Variables de entorno secretas
+.env
+.env.*
+!.env.example
