@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MY CHEMICAL MACCHIATO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Work+Sans:wght@100;200;300;400;500&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#ffdad4",
+                        "on-secondary-container": "#d1a1ff",
+                        "on-primary-fixed": "#410000",
+                        "primary": "#ffb4a8",
+                        "on-tertiary-container": "#afaeae",
+                        "surface": "#131313",
+                        "surface-container-highest": "#353534",
+                        "inverse-primary": "#b52619",
+                        "on-surface-variant": "#e3beb8",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#353534",
+                        "inverse-on-surface": "#313030",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-secondary-fixed-variant": "#622599",
+                        "on-secondary-fixed": "#2c0050",
+                        "tertiary-container": "#424242",
+                        "secondary": "#ddb7ff",
+                        "on-tertiary": "#303031",
+                        "secondary-container": "#622599",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container-low": "#1c1b1b",
+                        "primary-container": "#8b0000",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary": "#4a0080",
+                        "on-primary-container": "#ff907f",
+                        "on-background": "#e5e2e1",
+                        "on-primary-fixed-variant": "#920703",
+                        "surface-container": "#201f1f",
+                        "inverse-surface": "#e5e2e1",
+                        "secondary-fixed-dim": "#ddb7ff",
+                        "surface-tint": "#ffb4a8",
+                        "on-surface": "#e5e2e1",
+                        "outline-variant": "#5a403c",
+                        "tertiary": "#c7c6c6",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "on-primary": "#690000",
+                        "error-container": "#93000a",
+                        "surface-bright": "#3a3939",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "outline": "#aa8984",
+                        "on-error": "#690005",
+                        "background": "#131313",
+                        "secondary-fixed": "#f0dbff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Work Sans"],
+                        "label": ["Space Grotesk"],
+                        "mono": ["Courier Prime", "monospace"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>body {
+    background-color: #0a0a0a;
+    color: #e5e2e1;
+    font-family: "Courier Prime", monospace
+    }
+.rain-overlay {
+    background-image: linear-gradient(rgba(10, 10, 10, 0.9), rgba(10, 10, 10, 0.9)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuAZ4ZXFQXAXMGWR5dFXhMylPn2DXP-XcyPHebtLn6QCkdfnCwMj2IQggSuS2eyXgjxVAEO-DFWKZv-yUanku38lXuYYMpcneitSHyKjjBOLVrgIkzgBE1UWu4zNnsKbRn1-Eia0tjF3nB1P9QZ6056KH1dbHz5FBnYeHxXnB2BwEa9ECqRmmJBrKjPZMqTFU2poBS0qnOsCBgEI7augsimBUB2Xc6_NBbRcyxDpWcavrdOP_rgFoLyCC_oKHPl7hgMaI1HddcWCiuc);
+    pointer-events: none
+    }
+.grunge-border {
+    border: 2px solid #5a403c;
+    position: relative
+    }
+.grunge-border::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(to bottom, #8b0000 20%, transparent 100%);
+    opacity: 0.3
+    }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.fill-icon {
+    font-variation-settings: "FILL" 1
+    }</style>
+</head>
+<body class="selection:bg-primary-container selection:text-white">
+<!-- Rain & Texture Background -->
+<div class="fixed inset-0 rain-overlay z-0"></div>
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-[#131313] dark:bg-[#131313] flex justify-between items-center w-full px-8 py-6 max-w-none border-b-0">
+<div class="flex flex-col">
+<h1 class="text-3xl font-black text-[#ffb4a8] tracking-[-0.05em] leading-[0.9] font-['Space_Grotesk'] uppercase">MY CHEMICAL MACCHIATO</h1>
+<span class="text-[10px] tracking-[0.2em] uppercase text-on-surface-variant opacity-60">where espresso meets eternal suffering</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#ffb4a8] border-b-2 border-[#8b0000] pb-1 font-['Space_Grotesk'] tracking-tighter uppercase text-sm hover:text-[#ddb7ff] transition-colors duration-300" href="#">The Ritual</a>
+<a class="text-[#e5e2e1] opacity-70 font-['Space_Grotesk'] tracking-tighter uppercase text-sm hover:text-[#ddb7ff] transition-colors duration-300" href="#">Angst Menu</a>
+<a class="text-[#e5e2e1] opacity-70 font-['Space_Grotesk'] tracking-tighter uppercase text-sm hover:text-[#ddb7ff] transition-colors duration-300" href="#">Venomous Blends</a>
+<a class="text-[#e5e2e1] opacity-70 font-['Space_Grotesk'] tracking-tighter uppercase text-sm hover:text-[#ddb7ff] transition-colors duration-300" href="#">The Void</a>
+</nav>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#ffb4a8] cursor-pointer hover:scale-95 duration-150" data-icon="skull">skull</span>
+<span class="material-symbols-outlined text-[#ffb4a8] cursor-pointer hover:scale-95 duration-150" data-icon="history">history</span>
+</div>
+</header>
+<main class="relative z-10 max-w-7xl mx-auto px-6 py-12">
+<!-- Barista Bubble Section -->
+<section class="flex flex-col md:flex-row items-center gap-12 mb-24">
+<div class="w-48 h-48 grayscale contrast-125 border-4 border-outline-variant p-1 shrink-0 overflow-hidden">
+<img alt="Barista" class="w-full h-full object-cover" data-alt="moody black and white portrait of a somber barista with dark hair and tattoos in a dimly lit underground cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmtYv3BIhG506iJIGQuIafXS2b1snHHgMzP3rbbAd3RJJvX5nzuofoMSKZv4gq5wa0r59zsoHXEpYkMz4EClI3_4sj2jI0l4V4ARqm0N7qSHsZa2AukhwZRmgvrKa_6CfvuN4SUsIfA3jwatOc2ON2MupN1IulGAmiAWjxP0vCQOG8q5K4W_gNukW3-e8ZaiTduiFwfT-kHOUTypnI3K0B955Mp2JfY0utuJWYaN2nYyuWV2h3EmS2Ips-HBYsRyLGnrxKGiEdcQg"/>
+</div>
+<div class="relative bg-surface-container-low p-8 border-l-4 border-primary-container max-w-2xl">
+<div class="absolute -left-3 top-8 w-6 h-6 bg-surface-container-low rotate-45 border-l-4 border-b-4 border-primary-container md:block hidden"></div>
+<p id="barista-dialog" class="text-xl italic font-mono leading-relaxed text-on-surface transition-opacity duration-300">
+                    "I put two shots of despair and a splash of oat milk in this. It won't heal your soul, but it'll keep you awake for the haunting."
+                </p>
+<div class="mt-4 flex justify-end">
+<span class="text-[10px] uppercase tracking-widest text-primary">— Gerard, Lead Alchemist</span>
+</div>
+</div>
+</section>
+<!-- Menu Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Item 1 -->
+<div class="group relative bg-surface-container-lowest p-8 border border-outline-variant hover:border-primary-container transition-all duration-500 hover:shadow-[0_0_30px_rgba(139,0,0,0.2)]">
+<div class="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" data-icon="water_drop">water_drop</span>
+</div>
+<h3 class="text-2xl font-bold text-primary mb-2 font-headline uppercase tracking-tighter">Helena Hazelnut</h3>
+<p class="text-xs text-on-surface-variant mb-6 font-mono opacity-60 uppercase">Drowned in syrup, topped with mourning</p>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-sm border-b border-outline-variant pb-2">
+<span>PRICE</span>
+<span class="text-primary">$6.66</span>
+</div>
+<div class="flex justify-between text-sm border-b border-outline-variant pb-2">
+<span>CALORIES</span>
+<span>340Kcal</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-[10px] tracking-widest uppercase opacity-60">Angst Level</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs opacity-20">skull</span>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary-container text-white font-bold text-sm tracking-[0.3em] uppercase hover:bg-primary transition-all active:scale-95">PEDIR</button>
+</div>
+<!-- Item 2 -->
+<div class="group relative bg-surface-container-lowest p-8 border border-outline-variant hover:border-primary-container transition-all duration-500 hover:shadow-[0_0_30px_rgba(139,0,0,0.2)]">
+<h3 class="text-2xl font-bold text-primary mb-2 font-headline uppercase tracking-tighter">Welcome to the Black Roast</h3>
+<p class="text-xs text-on-surface-variant mb-6 font-mono opacity-60 uppercase">Charred beans for the broken-hearted</p>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-sm border-b border-outline-variant pb-2">
+<span>PRICE</span>
+<span class="text-primary">$5.50</span>
+</div>
+<div class="flex justify-between text-sm border-b border-outline-variant pb-2">
+<span>CALORIES</span>
+<span>0Kcal</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-[10px] tracking-widest uppercase opacity-60">Angst Level</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary-container text-white font-bold text-sm tracking-[0.3em] uppercase hover:bg-primary transition-all active:scale-95">PEDIR</button>
+</div>
+<!-- Item 3 -->
+<div class="group relative bg-surface-container-lowest p-8 border border-outline-variant hover:border-primary-container transition-all duration-500 hover:shadow-[0_0_30px_rgba(139,0,0,0.2)]">
+<h3 class="text-2xl font-bold text-primary mb-2 font-headline uppercase tracking-tighter">Teenagers Scare the Brew Out of Me</h3>
+<p class="text-xs text-on-surface-variant mb-6 font-mono opacity-60 uppercase">Extra shot for the high school trauma</p>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-sm border-b border-outline-variant pb-2">
+<span>PRICE</span>
+<span class="text-primary">$7.12</span>
+</div>
+<div class="flex justify-between text-sm border-b border-outline-variant pb-2">
+<span>CALORIES</span>
+<span>420Kcal</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-[10px] tracking-widest uppercase opacity-60">Angst Level</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs text-primary fill-icon">skull</span>
+<span class="material-symbols-outlined text-xs opacity-20">skull</span>
+<span class="material-symbols-outlined text-xs opacity-20">skull</span>
+<span class="material-symbols-outlined text-xs opacity-20">skull</span>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary-container text-white font-bold text-sm tracking-[0.3em] uppercase hover:bg-primary transition-all active:scale-95">PEDIR</button>
+</div>
+</div>
+<!-- Rose Silhouette Divider -->
+<div class="py-24 flex justify-center opacity-10">
+<span class="material-symbols-outlined text-8xl" data-icon="eco">eco</span>
+<span class="material-symbols-outlined text-8xl -scale-x-100" data-icon="eco">eco</span>
+</div>
+</main>
+<!-- SideNavBar (Admin Panel) -->
+<aside class="fixed right-0 top-0 h-full w-80 bg-[#0e0e0e]/95 backdrop-blur-xl z-40 transform translate-x-full hover:translate-x-0 transition-transform duration-500 border-l border-[#5a403c]/15 shadow-[0_0_40px_rgba(44,0,80,0.12)] font-['Work_Sans'] font-light">
+<!-- Pull Tab -->
+<div class="absolute -left-10 top-1/2 -translate-y-1/2 bg-[#0e0e0e]/95 border border-[#5a403c]/15 p-2 cursor-pointer flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="settings">settings</span>
+</div>
+<div class="flex flex-col h-full py-10 px-8">
+<div class="mb-10">
+<h2 class="text-[#ffb4a8] font-bold text-xl uppercase tracking-tighter">ADMIN VOID</h2>
+<p class="text-[10px] text-on-surface-variant opacity-60 uppercase">Controlled Chaos</p>
+</div>
+<div class="space-y-8">
+<div>
+<label class="block text-[10px] uppercase tracking-widest mb-2 opacity-60">Brew Name</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary transition-colors py-2 outline-none text-sm placeholder:opacity-20" placeholder="e.g. Cancer Caramel" type="text"/>
+</div>
+<div>
+<label class="block text-[10px] uppercase tracking-widest mb-2 opacity-60">Price</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary transition-colors py-2 outline-none text-sm" placeholder="$0.00" type="text"/>
+</div>
+<div>
+<label class="block text-[10px] uppercase tracking-widest mb-2 opacity-60">Suffering Level (1-10)</label>
+<input class="w-full accent-primary-container" type="range"/>
+</div>
+<button class="w-full py-4 mt-4 border border-primary-container text-primary text-xs tracking-widest uppercase hover:bg-primary-container hover:text-white transition-all">MANIFEST ITEM</button>
+</div>
+<nav class="mt-auto space-y-2">
+<div class="flex items-center gap-4 px-4 py-3 text-[#ffb4a8] bg-[#1c1b1b]">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-sm">Dashboard</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 text-[#e3beb8] hover:bg-[#353534] cursor-pointer">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="text-sm">Inventory</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 text-[#e3beb8] hover:bg-[#353534] cursor-pointer">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="text-sm">Brew Logs</span>
+</div>
+</nav>
+</div>
+</aside>
+<!-- Lupita Corner -->
+<div class="fixed bottom-8 right-8 z-50 group flex flex-col items-end">
+<div class="bg-surface-container-high border border-outline-variant px-4 py-2 mb-4 relative opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="text-[11px] font-mono lowercase">la vida es dura...</p>
+<div class="absolute -bottom-2 right-4 w-4 h-4 bg-surface-container-high border-r border-b border-outline-variant rotate-45"></div>
+</div>
+<div class="w-16 h-16 grayscale sepia-[.3] contrast-125 border-2 border-primary-container p-0.5">
+<img alt="Lupita" class="w-full h-full object-cover" data-alt="Close-up of a small sad-looking dog with soulful eyes sitting in a dark, atmospheric environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLSx3tkd27Sq_cl47DnBHWTwXjqVWcJ1Kc-1xm2OchPuKXVk0fpolRF9bBR7hr7eZemhYTU3HX0AMcRi668pHpsAaHOEG1f5eHq_QZXCxs7BU77jIC29d-DUx385EsgPMU69A1FnycNueSmB5Mm7G-qgnNIDXidolnyddRsnbSFP5sTippBxanaqPv7UZXdD7GQFlh3jc5mFF4_y1NWq_JfCLnM21atiMiT8-zhCd2m31JnNEbNRG4MVDqxzMu65Wk1E4NjRL0ptg"/>
+</div>
+</div>
+<!-- Footer -->
+<footer class="flex flex-col items-center justify-center w-full py-12 gap-4 bg-[#0e0e0e] border-t border-[#5a403c]/15 font-['Space_Grotesk'] text-xs tracking-widest uppercase">
+<p class="text-[#8b0000]">© 2024 MY CHEMICAL MACCHIATO. STAY SCARED.</p>
+<div class="flex gap-8">
+<a class="text-[#e3beb8] hover:text-[#ffb4a8] underline decoration-dotted transition-opacity" href="#">Privacy Burial</a>
+<a class="text-[#e3beb8] hover:text-[#ffb4a8] underline decoration-dotted transition-opacity" href="#">Terms of Torment</a>
+<a class="text-[#e3beb8] hover:text-[#ffb4a8] underline decoration-dotted transition-opacity" href="#">Contact the Abyss</a>
+</div>
+</footer>
+<script>
+    async function fetchDialog() {
+        const dialogEl = document.getElementById('barista-dialog');
+        dialogEl.style.opacity = '0';
+        try {
+            const res = await fetch('/dialogo/random');
+            if (res.ok) {
+                const data = await res.json();
+                setTimeout(() => {
+                    dialogEl.innerText = `"${data.texto}"`;
+                    dialogEl.style.opacity = '1';
+                }, 300);
+            }
+        } catch (e) {
+            console.error(e);
+            dialogEl.style.opacity = '1';
+        }
+    }
+
+    document.querySelectorAll('button').forEach(btn => {
+        if(btn.innerText.includes('PEDIR')) {
+            btn.addEventListener('click', fetchDialog);
+        }
+    });
+
+    const baristaImgContainer = document.querySelector('img[alt="Barista"]').parentElement;
+    baristaImgContainer.style.cursor = 'pointer';
+    baristaImgContainer.addEventListener('click', fetchDialog);
+</script>
+</body></html>
